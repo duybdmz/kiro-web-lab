@@ -3,7 +3,7 @@ const request = require('supertest');
 // Use in-memory database for tests
 process.env.DB_PATH = ':memory:';
 
-const app = require('../src/index');
+const app = require('../src/api/index');
 const { resetDatabase, closeDatabase } = require('../src/database');
 
 beforeEach(() => {
